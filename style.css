@@ -12,38 +12,86 @@ body {
     background-attachment: fixed;
 }
 
-.links {
-    text-align: center;
-    align-items: center;
-    display: grid;
-    grid-template-columns: 50% 50%;
-}
-/*
-.cvicon {
+/* NAV */
 
+.bar {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
 }
-*/
+
+.barlogo {
+    font-size: 0.75rem;
+}
+
+.links {
+    display: flex; 
+    justify-content: right;
+    align-items: center;
+}
+
+.linkedin {
+    width: 5%;
+    padding-right: 2%;
+}
+
+.linkedin img {
+    width: 100%;
+    filter: brightness(0) saturate(100%) invert(99%) sepia(1%) saturate(208%) hue-rotate(127deg) brightness(114%) contrast(100%);
+}
+
+.linkedin:hover {
+    filter: brightness(0) saturate(100%) invert(52%) sepia(6%) saturate(0%) hue-rotate(242deg) brightness(93%) contrast(83%);
+}
+
+.cvicon {
+    width: 5%;
+}
+
 .cvicon img {
     filter: brightness(0) saturate(100%) invert(99%) sepia(1%) saturate(208%) hue-rotate(127deg) brightness(114%) contrast(100%);
-    width: 22%;
+    width: 100%;
 }
 
 .cvicon:hover {
     filter: brightness(0) saturate(100%) invert(52%) sepia(6%) saturate(0%) hue-rotate(242deg) brightness(93%) contrast(83%);
 }
-/*
+
 .aboveracing {
+    width: 10%;
 }
-*/
+
 .aboveracing img {
-    width: 50%;
+    width: 100%;
 }
 
 .aboveracing:hover {
     filter: brightness(0) saturate(100%) invert(52%) sepia(6%) saturate(0%) hue-rotate(242deg) brightness(93%) contrast(83%);
 }
 
+/* HOME */
+
+.home {
+    min-height: 100vh;
+    padding: 1rem;
+}
+
 .hello {
-    text-align: center;
-    margin-top: 10%;
+    display: grid;
+    justify-content: center;
+}
+
+/* EXP */
+
+.exp {
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+/* PROJECTS */
+
+.projects {
+    min-height: 100vh;
+    padding: 1rem;
 }
