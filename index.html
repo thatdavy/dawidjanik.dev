@@ -7,6 +7,7 @@
         <title>dawidjanik.dev</title>
         <link rel="stylesheet" href="./style.css">
         <link rel="icon" href="https://www.flaticon.com/free-icons/development" type="image/x-icon">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     </head>
     <body>
         <!-- NAV -->
@@ -36,8 +37,21 @@
             <!-- HOME -->
             <section class="home">
                 <div class="hello">
-                    <h1>hi, it's dawid here</h1>
-                    <h2>and a lot it is building now</h2>
+                    <h1 id="hi">hi, it's dawid here</h1>
+                    <script type="text/javascript">
+                        (function () {
+                            var hi = [
+                                "hi, it's dawid here",
+                                "czesc, tu dawid z tej strony"
+                            ],
+                            i = 0;
+                            setInterval(function (){
+                                $('#hi').fadeOut(function (){
+                                    $(this).html(hi[(i = (i + 1) % hi.length)]).fadeIn();
+                                });
+                            }, 3000)
+                        })();
+                    </script>
                 </div>
             </section>
             <!-- EXPERIENCE -->
