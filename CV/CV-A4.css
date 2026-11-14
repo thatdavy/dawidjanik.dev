@@ -30,9 +30,18 @@ h2 {
     color: brown;
 }
 
-.download {
+.buttons {
     text-align: center;
+}
+
+.download {
     cursor: pointer;
+    display: inline-block;
+}
+
+.back {
+    cursor: pointer;
+    display: inline-block;
 }
 
 /* HEAD */
