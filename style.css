@@ -266,3 +266,60 @@ hr {
     min-height: 100vh;
     padding: 1rem;
 }
+
+/* WORK IN PROGRESS */
+
+.wip {
+    position: relative;
+    overflow: hidden;
+}
+
+/* blur & block */
+.wip > *:not(.wip-label) {
+    filter: blur(20px);
+    opacity: 0.5;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* text center */
+.wip-label {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.wip-label h2 {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0 0 25px violet, 0 0 10px darkviolet;
+    animation: pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+    from { text-shadow: 0 0 10px darkviolet; }
+    to   { text-shadow: 0 0 30px violet, 0 0 50px violet; }
+}
+
+.wip-label p {
+    color: rgb(150, 150, 150);
+}
+
+.wip-label a {
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: violet;
+    text-underline-offset: 4px;
+    transition: text-shadow 0.2s, color 0.2s;
+}
+
+.wip-label a:hover {
+    color: violet;
+    text-shadow: 0 0 15px violet;
+}
