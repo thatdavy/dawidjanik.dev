@@ -15,6 +15,10 @@ html {
     scroll-behavior: smooth;
 }
 
+@media (hover: none) {
+    .explore a { color: white; }
+}
+
 /* NAV */
 
 .bar {
