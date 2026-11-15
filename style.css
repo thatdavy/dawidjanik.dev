@@ -3,12 +3,12 @@ body {
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: black;
-    /*background-image: url("background.gif");*/
+    /*background-image: url("background.gif");
     width: 99%;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    background-attachment: fixed;
+    background-attachment: fixed;*/
 }
 
 /* NAV */
@@ -99,18 +99,59 @@ body {
 }
 
 .shortexp1 {
-    display: inline-block;
-}
 
-.office {
-    width: 5%;
-    
 }
 
 .shortexp2 {
-    display: inline-block;
-    margin-left: 25%;
+
 }
+
+.shortexpblock1 {
+
+}
+
+.shortexpblock2 {
+    display: inline;
+}
+
+.shortexpicons {
+    margin-top: 1%;
+    max-inline-size: 300px;
+}
+
+.shortexpicon {
+    display: inline-block;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.shortexpicon img {
+    width: 40px;
+    height: auto;
+}
+
+.icontext {
+    visibility: hidden; /* Hidden by default */
+    width: 130px;
+    background-color: rgb(117, 117, 117);
+    color: #ffffff;
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1; /* Ensure tooltip is displayed above content */
+    width: 130px;
+    bottom: 110%;
+    left: 65%;
+    margin-left: -65px; /* Use half of the width (130/2 = 65), to center the tooltip */
+}
+
+.shortexpicon:hover .icontext {
+    visibility: visible;
+}
+
+
 
 /* EXP */
 
