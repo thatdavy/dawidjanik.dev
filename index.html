@@ -59,7 +59,7 @@
                         <div class="shortexp0">
                             <div class="shortexpblock1">
                                 <div class="shortexp1">
-                                    experienced in:
+                                    Experienced in:
                                 </div>
                                 <div class="shortexpicons">
                                     <div class="shortexpicon">
@@ -91,7 +91,7 @@
 
                             <div class="shortexpblock2">
                                 <div class="shortexp2">
-                                    currently getting on:
+                                    Currently getting on:
                                 </div>
                                 <div class="shortexpicons">
                                     <div class="shortexpicon">
@@ -107,14 +107,19 @@
                         </div>
 
                         <div class="explore">
-                            <div class="exploreleft">
+                            <div class="exploreexp">
                                 <a href="#exp">
-                                    <h2>experience</h2>
+                                    <h2>Experience</h2>
                                 </a>
                             </div>
-                            <div class="exploreright">
+                            <div class="exploreprojects">
                                 <a href="#projects">
-                                    <h2>projects</h2>
+                                    <h2>Projects</h2>
+                                </a>
+                            </div>
+                            <div class="explorecontant">
+                                <a href="#" id="contact-open">
+                                    <h2>Contact</h2>
                                 </a>
                             </div>
                         </div>
@@ -144,5 +149,39 @@
         <footer>
 
         </footer>
+        <dialog id="contact-dialog" class="contact-dialog">
+            <button class="contact-close" id="contact-close" aria-label="Close">&times;</button>
+            <h2>get in touch</h2>
+
+            <a class="contact-item" href="tel:+44XXXXXXXXXX">
+                <span class="contact-label">Phone</span>
+                <span>+44 XXXX XXXXXX</span>
+            </a>
+
+            <a class="contact-item" href="https://www.linkedin.com/in/d-janik/" target="_blank" rel="noopener">
+                <span class="contact-label">LinkedIn</span>
+                <span>linkedin.com/in/d-janik</span>
+            </a>
+
+            <a class="contact-item" href="./CV/CV-A4.html" target="_blank">
+                <span class="contact-label">CV</span>
+                <span>View my CV</span>
+            </a>
+        </dialog>
+        <script>
+            const dialog = document.getElementById('contact-dialog');
+
+            document.getElementById('contact-open').addEventListener('click', (e) => {
+                e.preventDefault();
+                dialog.showModal();
+            });
+
+            document.getElementById('contact-close').addEventListener('click', () => dialog.close());
+
+            // kliknięcie w tło (poza okienkiem) też zamyka
+            dialog.addEventListener('click', (e) => {
+                if (e.target === dialog) dialog.close();
+            });
+        </script>
     </body>
 </html>
