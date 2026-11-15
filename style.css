@@ -91,38 +91,27 @@ body {
 }
 
 .about {
-    max-width: 60vh;
+    max-width: 700px;
 }
+
+/* SHORT EXPERIENCE */
 
 .shortexp0 {
     margin-top: 5%;
-}
-
-.shortexp1 {
-
-}
-
-.shortexp2 {
-
-}
-
-.shortexpblock1 {
-
-}
-
-.shortexpblock2 {
-    display: inline;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15%;
+    align-items: flex-start;
 }
 
 .shortexpicons {
     margin-top: 1%;
-    max-inline-size: 300px;
+    max-width: 300px;
 }
 
 .shortexpicon {
     display: inline-block;
     position: relative;
-    display: inline-block;
     cursor: pointer;
 }
 
@@ -151,7 +140,14 @@ body {
     visibility: visible;
 }
 
+/* EXPLORE */
 
+.explore {
+    text-align: center;
+    margin-top: 30%;
+    display: flex;
+    gap: 40px;
+}
 
 /* EXP */
 
