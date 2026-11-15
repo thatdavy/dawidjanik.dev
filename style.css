@@ -11,6 +11,10 @@ body {
     background-attachment: fixed;*/
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* NAV */
 
 .bar {
@@ -112,7 +116,6 @@ body {
 .shortexpicon {
     display: inline-block;
     position: relative;
-    cursor: pointer;
 }
 
 .shortexpicon img {
@@ -149,26 +152,35 @@ body {
 /* EXPLORE */
 
 .explore {
-    text-shadow: 1px 1px 2px black, 0 0 50px violet, 0 0 10px darkviolet;
+    text-shadow: 1px 1px 2px, 0 0 50px violet, 0 0 10px darkviolet;
     cursor: pointer;
     margin-top: 30%;
     display: flex;
     justify-content: center;
-    gap: 200px;
+    gap: 150px;
 }
 
 .explore a {
-    color: black;
+    display: inline-block;
+    padding: 40px 60px;       /* hover area now covers the glow */
+    color: transparent;       /* text invisible, shadow still renders */
     text-decoration: none;
 }
 
 .explore a:hover {
-    color: violet;
+    color: white;             /* or violet */
 }
 
 .explore h2 {
-    transition: color 0.2s;
+    margin: 0;
+    transition: color 0.3s;
 }
+
+.explore a:hover h2 {
+    text-shadow: 0 0 20px violet;
+}
+
+
 
 /* EXP */
 
