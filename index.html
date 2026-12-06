@@ -131,12 +131,129 @@
 
             <hr>
             <section class="exp wip" id="exp">
-                <div class="wip-label">
+                <!-- <div class="wip-label">
                     <h2>under construction</h2>
                     <p>coming soon, meanwhile <a href="./CV/CV-A4.html" target="_blank">see my CV</a></p>
+                </div> -->
+                <div class="expbox">
+                    <div class="exptitle">
+                        <h1>career path</h1>
+                    </div>
+                    <div class="expcardlist">
+                        <div class="expcardleft">
+                            <div class="expcard">
+                                <div class="expcardtitle">
+                                    <h2>Automotive Technician</h2>
+                                    <span>Jul 2025 - Present</span>
+                                </div>
+                                <div class="expcardplace">
+                                    A to Z Motor Spares, Wakefield
+                                </div>
+                                <br>
+                                <div class="expcarddesc">
+                                    <ul>
+                                        <li>Diagnose and resolve complex electrical and mechanical faults using specialist diagnostic equipment (Launch, VCDS), applying structured troubleshooting and root cause analysis</li>
+                                        <li>Communicate technical findings clearly to customers, explaining issues and recommending solutions</li>
+                                        <li>Carry out servicing, maintenance and repairs across a wide range of vehicle makes and models under time pressure</li>
+                                    </ul>
+                                </div>
+                                <button class="expArrow"></button>
+                            </div>
+                        </div>
+                        <div class="expcardright">
+                            <div class="expcard">
+                                <div class="expcardtitle">
+                                    <h2>Service Desk Analyst</h2>
+                                    <span>Mar 2022 - Jul 2025</span>
+                                </div>
+                                <div class="expcardplace">
+                                    Torque Logistics, Leeds
+                                </div>
+                                <br>
+                                <div class="expcarddesc">
+                                    <ul>
+                                        <li>Provided 1st & 2nd line IT support to c.1,000 users across 8 sites and 36 departments, handling 5-15 tickets daily via ManageEngine ServiceDesk Plus, ensuring SLAs were consistently met</li>
+                                        <li>Diagnosed and resolved hardware, software and network issues across Windows 10/11 workstations, laptops, mobile devices and printers, using Active Directory, Microsoft 365 and TeamViewer for remote support</li>
+                                        <li>Escalated incidents and service requests to management and third-party suppliers, maintaining service continuity across all sites</li>
+                                        <li>Researched hardware offers and managed procurement, raising purchase orders and coordinating deployment</li>
+                                        <li>Identified required software updates and coordinated packaging, testing, deployment and patching; wrote and maintained technical documentation</li>
+                                    </ul>
+                                </div>
+                                <button class="expArrow"></button>
+                            </div>
+                        </div>
+                        <div class="expcardleft">
+                            <div class="expcard">
+                                <div class="expcardtitle">
+                                    <h2>Warehouse Administrator</h2>
+                                    <span>Aug 2021 - Mar 2022</span>
+                                </div>
+                                <div class="expcardplace">
+                                    Torque Logistics, Wakefield
+                                </div>
+                                <br>
+                                <div class="expcarddesc">
+                                    <ul>
+                                        <li>Used WMS and MS Office to support management with accurate reporting</li>
+                                        <li>Covered for Operations Supervisor, leading teams up to 10 staff and maintaining hourly KPIs</li>
+                                        <li>Liaised with clients to resolve queries and improve Torque's service delivery</li>
+                                        <li>Troubleshot printer issues to minimise production downtime</li>
+                                    </ul>
+                                </div>
+                                <button class="expArrow"></button>
+                            </div>
+                        </div>
+                        <div class="expcardright">
+                            <div class="expcard">
+                                <div class="expcardtitle">
+                                    <h2>Warehouse Operative</h2>
+                                    <span>Nov 2020 - Aug 2021</span>
+                                </div>
+                                <div class="expcardplace">
+                                    Torque Logistics, Wakefield
+                                </div>
+                                <br>
+                                <div class="expcarddesc">
+                                    <ul>
+                                        <li>Diagnose and resolve complex electrical and mechanical faults using specialist diagnostic equipment (Launch, VCDS), applying structured troubleshooting and root cause analysis</li>
+                                        <li>Communicate technical findings clearly to customers, explaining issues and recommending solutions</li>
+                                        <li>Carry out servicing, maintenance and repairs across a wide range of vehicle makes and models under time pressure</li>
+                                    </ul>
+                                </div>
+                                <button class="expArrow" style="pointer-events: none;"></button>
+                            </div>
+                        </div>
+                        <div class="expcardleft">
+                            <div class="expcard">
+                                <div class="expcardtitle">
+                                    <h2>IT Specialist Internship</h2>
+                                    <span>Jan 2019 - Apr 2019</span>
+                                </div>
+                                <div class="expcardplace">
+                                    General Hospital, Jaworzno in Poland
+                                </div>
+                                <br>
+                                <div class="expcarddesc">
+                                    <ul>
+                                        <li>Support the IT team in maintaining hardware, software and other systems</li>
+                                        <li>Assisting with troubleshooting issues and providing technical support</li>
+                                        <li>Working under pressure when resolving system issues</li>
+                                    </ul>
+                                </div>
+                                <button class="expArrow"></button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <h1>exp</h1>
-                <div>...</div>
+                <script>
+                    document.querySelectorAll('.expArrow').forEach(function (btn) {
+                        btn.addEventListener('click', function () {
+                            var card = btn.closest('.expcard');
+                            var isOpen = card.classList.toggle('open');
+                            btn.setAttribute('aria-expanded', isOpen);
+                        });
+                    });
+                </script>
             </section>
 
             <!-- PROJECTS -->

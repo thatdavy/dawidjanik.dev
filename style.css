@@ -277,6 +277,101 @@ hr {
 .exp {
     min-height: 100vh;
     padding: 1rem;
+    gap: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.expbox {
+    margin-bottom: 50px;
+}
+
+.exptitle {
+    
+}
+
+.expcardlist {
+    
+}
+
+.expcard {
+    margin-top: 50px;
+    width: 50rem;
+    border: 3px solid violet;
+    border-radius: 12px;
+    padding: 1rem 1rem 0.5rem;
+    box-shadow: 0 0 20px violet;
+}
+
+.expcardright {
+    margin-top: 50px;
+    margin-left: 200px;
+    width: 50rem;
+}
+
+.expcardtitle {
+    margin-top: -25px;
+    display: flex;
+}
+
+.expcardtitle span {
+    margin-top: 25px;
+    margin-left: auto;
+}
+
+.expcardplace {
+    margin-top: -15px;
+}
+
+.expcarddesc {
+    display: grid;
+    grid-template-rows: 0fr;            /* collapsed */
+    transition: grid-template-rows 0.3s ease;
+}
+
+.expcard.open .expcarddesc {
+    grid-template-rows: 1fr;            /* expanded */
+}
+
+.expcarddesc > ul {
+    min-height: 0;                      /* required for the 0fr trick */
+    overflow: hidden;
+    margin: 0;
+    padding: 0 0 0 1.5rem;
+}
+
+
+/* the arrow button */
+.expArrow {
+    display: block;
+    width: 40px;
+    height: 30px;
+    margin: 0.5rem auto 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+
+/* the arrow itself: a square with two borders, rotated into a "v" */
+.expArrow::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    border-right: 3px solid violet;
+    border-bottom: 3px solid violet;
+    transform: translateX(-50%) rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+/* flips up when open */
+.expcard.open .expArrow::before {
+    top: 11px;
+    transform: translateX(-50%) rotate(225deg);
 }
 
 /* PROJECTS */
@@ -295,10 +390,10 @@ hr {
 
 /* blur & block */
 .wip > *:not(.wip-label) {
-    filter: blur(20px);
+    /*filter: blur(20px);
     opacity: 0.5;
     pointer-events: none;
-    user-select: none;
+    user-select: none;*/
 }
 
 /* text center */
