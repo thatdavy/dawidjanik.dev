@@ -390,10 +390,10 @@ hr {
 
 /* blur & block */
 .wip > *:not(.wip-label) {
-    /*filter: blur(20px);
+    filter: blur(20px);
     opacity: 0.5;
     pointer-events: none;
-    user-select: none;*/
+    user-select: none;
 }
 
 /* text center */
