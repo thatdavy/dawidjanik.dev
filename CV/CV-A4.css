@@ -60,7 +60,8 @@ h2 {
 }
 
 img {
-    width: 10px;
+    width: 16px;
+    margin-bottom: -3px; /* centering icon with text */
 }
 
 .icon {
@@ -78,6 +79,11 @@ img {
 }
 
 .location {
+    display: inline;
+    padding-right: 5%;
+}
+
+.website {
     display: inline;
 }
 
