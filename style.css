@@ -17,6 +17,8 @@
 }
 
 html {
+    background: var(--black);
+    color-scheme: dark; /* the browser uses its dark style too */
     scroll-behavior: smooth;
 }
 
