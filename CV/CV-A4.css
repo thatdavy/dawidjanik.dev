@@ -126,7 +126,84 @@ img {
     grid-template-columns: 75% 25%;
 }
 
+/* PHONES AND SMALL SCREENS
+   Everything above stays the same. These rules only work when the
+   screen is narrower than the A4 page (820px or less).
+   "screen" means they are ignored when you print or save as PDF. */
 
+@media screen and (max-width: 820px) {
+    body {
+        margin: 0;
+        font-size: 16px;
+    }
 
+    main {
+        width: 100%; /* fit the screen instead of 210mm */
+        height: auto; /* grow with the text instead of 297mm */
+        margin: 0;
+        padding: 0 0 20px 0;
+        border: 0;
+        box-shadow: none;
+    }
 
+    .buttons {
+        padding: 12px;
+    }
 
+    .buttons button {
+        padding: 12px 16px; /* easier to tap */
+        font-size: 16px;
+    }
+
+    .header {
+        margin: 0;
+        padding: 16px 20px;
+    }
+
+    h1 {
+        margin-top: 0;
+    }
+
+    /* contact details under each other: icon, then text */
+    .details {
+        display: grid;
+        grid-template-columns: 28px 1fr;
+        row-gap: 6px;
+        margin-left: 0;
+    }
+
+    /* one column instead of two */
+    .structure1 {
+        display: block;
+        padding: 0 20px;
+    }
+
+    .left-side,
+    .right-side {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .jobt {
+        font-size: 17px;
+    }
+
+    .company {
+        color: dimgray; /* darker, easier to read */
+        font-size: 15px;
+    }
+
+    /* dates go under the job title */
+    .jobtitle {
+        display: block;
+    }
+
+    .worktime {
+        text-align: left;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+}
