@@ -43,12 +43,15 @@ const lockPage = `
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Tells phones: this page is already dark, do not change its colours -->
+    <meta name="color-scheme" content="dark">
     <title>Preview</title>
     <style>
+        html { background: black; color-scheme: dark; }
         body { margin: 0; padding: 30vh 20px 0; background: black; color: white; font: 18px sans-serif; text-align: center; }
-        input, button { padding: 12px; border: 0; border-radius: 8px; font: inherit; }
-        input { width: 120px; text-align: center; letter-spacing: 6px; }
-        button { background: violet; cursor: pointer; }
+        input, button { padding: 12px; border: 1px solid violet; border-radius: 8px; font: inherit; }
+        input { width: 120px; background: #1c1c1c; color: white; text-align: center; letter-spacing: 6px; }
+        button { background: violet; color: black; cursor: pointer; }
         #message { min-height: 28px; color: violet; }
     </style>
 </head>
