@@ -56,7 +56,6 @@ h2 {
     margin-left: 3px;
     display: inline;
     color: white;
-    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(71deg) brightness(105%) contrast(101%);
 }
 
 img {
@@ -66,6 +65,7 @@ img {
 
 .icon {
     display: inline;
+    filter: brightness(0) invert(100%); /* turns the icons white. Only on the icons, so the text can still be read in the PDF */
 }
 
 .email {
