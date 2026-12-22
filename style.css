@@ -125,6 +125,9 @@ header {
 }
 
 .links a {
+    display: flex; /* icon and text next to each other */
+    align-items: center;
+    gap: 8px;
     padding: 11px 16px;
     border-radius: 99px;
     background: var(--dark);
@@ -246,6 +249,22 @@ details li {
     max-width: 440px;
     margin-top: 64px;
     border-radius: 6px;
+}
+
+/* Small icons inside the buttons */
+.building .links img {
+    width: 18px;
+    margin: 0;
+}
+
+/* The store is the main button, so it is violet */
+.links .store {
+    background: var(--violet);
+    color: var(--black);
+}
+
+.links .store:hover {
+    background: var(--white);
 }
 
 /* Turns the logo around, like the old GIF did */
