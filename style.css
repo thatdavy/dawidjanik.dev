@@ -162,6 +162,7 @@ header {
 
 .learning {
     margin-top: 36px;
+    font-size: min(1.0625rem, 4.4vw); /* a bit smaller on small phones, so it stays on two lines */
 }
 
 .learning img {

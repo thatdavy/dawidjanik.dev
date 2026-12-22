@@ -15,6 +15,14 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;600&display=swap">
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- Always start at the top after a refresh.
+         Line 1: don't jump back to the old scroll position.
+         Line 2: remove "#contact" from the address if it's there. -->
+    <script>
+        history.scrollRestoration = "manual";
+        history.replaceState(null, "", location.pathname);
+    </script>
 </head>
 <body>
 
@@ -63,7 +71,7 @@
             <p class="learning">
                 Currently learning
                 <img src="images/html.png" alt=""> HTML and
-                <img src="images/css.png" alt=""> CSS.
+                <img src="images/css.png" alt=""> CSS.<br>
                 I’m practising on this website.
             </p>
         </section>
