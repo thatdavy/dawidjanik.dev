@@ -1,439 +1,288 @@
-body {
-    /*background-color: rgb(50, 50, 50);*/
-    color: white;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: black;
-    /*background-image: url("background.gif");
-    width: 99%;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;*/
+/* 1. COLOURS
+   Change a colour here and it changes everywhere.
+   Use one like this: color: var(--violet); */
+:root {
+    --black: black;
+    --dark: #1c1c1c;
+    --grey: #a8a8a8;
+    --white: white;
+    --violet: violet;
+}
+
+
+/* 2. WHOLE PAGE */
+* {
+    box-sizing: border-box; /* padding is counted inside the width */
 }
 
 html {
     scroll-behavior: smooth;
 }
 
-@media (hover: none) {
-    .explore a { color: white; }
+/* One narrow column: never wider than 680px,
+   and it shrinks by itself on a phone */
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 32px 20px 96px;
+    background: var(--black);
+    color: var(--grey);
+    font-family: "Inter", sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    text-align: center;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .explore h2,
-    .wip-label h2 {
-        animation: none;
-    }
+section {
+    margin-top: 112px;
 }
 
-/* NAV */
-
-.bar {
-    display: flex; 
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem;
+h1,
+h2,
+h3 {
+    margin: 0;
+    color: var(--white);
+    font-weight: 600;
 }
 
-.barlogo {
-    font-size: 0.75rem;
-    text-shadow: 1px 1px 2px black, 0 0 50px violet, 0 0 10px darkviolet;
+/* clamp(smallest, preferred, biggest): the text grows with the screen */
+h1 {
+    font-size: clamp(1.75rem, 9.6vw, 4.5rem);
+    line-height: 1.12;
+    letter-spacing: -0.04em;
+}
+
+h2 {
+    margin-bottom: 32px;
+    font-size: 2.25rem;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+
+h3 {
+    font-size: 1.1875rem;
+    letter-spacing: -0.01em;
+}
+
+p {
+    margin: 0;
+}
+
+/* The second font */
+em {
+    color: var(--violet);
+    font-family: "Instrument Serif", serif;
+    font-size: 1.2em; /* this font looks smaller, so we make it bigger */
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+a {
+    color: var(--white);
+    text-decoration-color: var(--violet);
+    text-underline-offset: 5px;
+}
+
+a:hover {
+    color: var(--violet);
+}
+
+/* Shows where you are when using the Tab key */
+:focus-visible {
+    outline: 2px solid var(--violet);
+    outline-offset: 4px;
+}
+
+
+/* 3. INTRO */
+header {
+    animation: fade-in 0.8s;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+}
+
+.photo {
+    width: 112px;
+    height: 112px;
+    margin-bottom: 28px;
+    border-radius: 50%; /* makes a circle */
+    /* the glow from the first version of the site */
+    box-shadow: 0 0 12px darkviolet, 0 0 45px darkviolet;
 }
 
 .links {
-    display: flex; 
-    justify-content: right;
-    align-items: center;
-}
-
-.linkedin {
-    width: 30px;
-    margin-left: 20px;
-    margin-right: 10px;
-}
-
-.linkedin img {
-    width: 100%;
-    filter: brightness(0) saturate(100%) invert(99%) sepia(1%) saturate(208%) hue-rotate(127deg) brightness(114%) contrast(100%);
-}
-
-.linkedin:hover {
-    filter: brightness(0) saturate(100%) invert(52%) sepia(6%) saturate(0%) hue-rotate(242deg) brightness(93%) contrast(83%);
-}
-
-.cvicon {
-    width: 30px;
-}
-
-.cvicon img {
-    filter: brightness(0) saturate(100%) invert(99%) sepia(1%) saturate(208%) hue-rotate(127deg) brightness(114%) contrast(100%);
-    width: 100%;
-}
-
-.cvicon:hover {
-    filter: brightness(0) saturate(100%) invert(52%) sepia(6%) saturate(0%) hue-rotate(242deg) brightness(93%) contrast(83%);
-}
-
-.aboveracing {
-    width: 80px;
-}
-
-.aboveracing img {
-    width: 100%;
-}
-
-.aboveracing:hover {
-    filter: brightness(0) saturate(100%) invert(52%) sepia(6%) saturate(0%) hue-rotate(242deg) brightness(93%) contrast(83%);
-}
-
-/* HOME */
-
-.home {
-    min-height: 100vh;
-    padding: 1rem;
     display: flex;
+    flex-wrap: wrap; /* links drop to a new line if there is no room */
     justify-content: center;
-    align-items: center;
+    gap: 8px;
+    margin: 32px 0;
 }
 
-.hello {
-    margin-top: -500px;
-    margin-left: 0px;
-}
-
-#hi{
-    text-shadow: 1px 1px 2px black, 0 0 50px violet, 0 0 10px darkviolet;
+.links a {
+    padding: 11px 16px;
+    border-radius: 99px;
+    background: var(--dark);
+    font-size: 0.9375rem;
+    text-decoration: none;
 }
 
 .about {
-    max-width: 700px;
+    font-size: 1.1875rem;
+    text-wrap: pretty; /* avoids one lonely word on the last line */
 }
 
-/* SHORT EXPERIENCE */
 
-.shortexp0 {
-    margin-top: 5%;
+/* 4. SKILLS */
+.skills {
     display: flex;
     flex-wrap: wrap;
-    gap: 15%;
-    align-items: flex-start;
+    justify-content: center;
+    gap: 14px 16px; /* up-down, left-right */
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--white);
+    font-size: 0.9375rem;
 }
 
-.shortexpicons {
-    margin-top: 1%;
-    max-width: 300px;
+.skills li {
+    display: flex;
+    align-items: center;
+    gap: 7px;
 }
 
-.shortexpicon {
-    display: inline-block;
-    position: relative;
+.skills img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain; /* fits the icon without stretching it */
 }
 
-.shortexpicon img {
-    width: 40px;
+.learning {
+    margin-top: 36px;
+}
+
+.learning img {
+    width: 20px;
+    vertical-align: -4px; /* lines the icon up with the text */
+}
+
+
+/* 5. CAREER */
+details {
+    border-top: 1px solid var(--dark);
+    text-align: left;
+}
+
+summary {
+    padding: 18px 40px 18px 0;
+    position: relative; /* so the plus sign can sit in its corner */
+    cursor: pointer;
+    list-style: none;   /* hides the default triangle */
+}
+
+summary::-webkit-details-marker {
+    display: none; /* the same, for iPhones */
+}
+
+/* Our own plus sign. It turns into a minus when open */
+summary::after {
+    content: "+";
+    position: absolute;
+    top: 12px;
+    right: 4px;
+    color: var(--violet);
+    font-size: 1.5rem;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+
+summary:hover h3 {
+    color: var(--violet);
+}
+
+details ul {
+    margin: 0;
+    padding: 0 0 24px 18px;
+}
+
+details li {
+    margin-bottom: 8px;
+}
+
+
+/* 6. THINGS I'M BUILDING */
+.building img {
+    width: 240px;
     height: auto;
-    transition: transform 0.2s;
+    margin-bottom: 20px;
 }
 
-.shortexpicon:hover img {
-    transform: scale(1.2);
+.building p {
+    max-width: 440px;
+    margin: 0 auto;
 }
 
-.icontext {
-    visibility: hidden;
-    opacity: 0;
-    background-color: darkviolet;
-    color: #ffffff;
-    text-align: center;
-    padding: 5px 10px;
+.building .game {
+    width: 100%;
+    max-width: 440px;
+    margin-top: 64px;
     border-radius: 6px;
-    position: absolute;
-    z-index: 1;
-    width: max-content;         /* width = text width */
-    white-space: nowrap;        /* text in one line */
-    bottom: 115%;  /* position of the text box*/
-    left: 50%;
-    transform: translateX(-50%); /* center over the icon */
-    transition: opacity 0.2s, visibility 0.2s;
 }
 
-.shortexpicon:hover .icontext {
-    visibility: visible;
-    opacity: 1;
+/* Turns the logo around, like the old GIF did */
+.spin {
+    animation: spin 8s linear infinite;
 }
 
-/* EXPLORE */
-
-.explore {
-    text-shadow: 1px 1px 2px, 0 0 50px violet, 0 0 10px darkviolet;
-    cursor: pointer;
-    margin-top: 30%;
-    display: flex;
-    justify-content: center;
-    gap: 65px;
+@keyframes spin {
+    to { transform: rotateY(360deg); }
 }
 
-.explore a {
+
+/* 7. CONTACT */
+#contact a {
     display: inline-block;
-    padding: 40px 60px;       /* hover area now covers the glow */
-    color: transparent;       /* text invisible, shadow still renders */
-    text-decoration: none;
-}
-
-.explore a:hover {
-    color: white;             /* or violet */
-}
-
-.explore h2 {
-    margin: 0;
-    transition: color 0.3s;
-    animation: explore-pulse 2s ease-in-out infinite alternate;
-}
-
-@keyframes explore-pulse {
-    from { text-shadow: 0 0 10px darkviolet; }
-    to   { text-shadow: 0 0 25px violet, 0 0 50px violet; }
-}
-
-/* stagger the animation so the buttons don't pulse in perfect sync */
-.explore > div:nth-child(2) h2 { animation-delay: 0.4s; }
-.explore > div:nth-child(3) h2 { animation-delay: 0.8s; }
-
-/* pause the pulse on hover and reveal the text */
-.explore a:hover h2 {
-    animation: none;
-    text-shadow: 0 0 20px violet;
-}
-
-/* CONTACT POPUP */
-
-.contact-dialog {
-    background: #0b0b0f;
-    color: white;
-    border: 1px solid violet;
-    border-radius: 12px;
-    padding: 2rem 2.5rem;
-    width: min(90vw, 400px);
-    box-shadow: 0 0 30px rgba(238, 130, 238, 0.35);
-}
-
-.contact-dialog::backdrop {
-    background: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(4px);
-}
-
-.contact-dialog h2 {
-    margin-top: 0;
-    text-shadow: 0 0 15px violet;
-}
-
-.contact-close {
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 1.8rem;
-    cursor: pointer;
-}
-
-.contact-close:hover {
-    color: violet;
-}
-
-.contact-item {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding: 12px 14px;
-    margin-top: 10px;
-    border: 1px solid rgb(70, 70, 70);
-    border-radius: 8px;
-    color: white;
-    text-decoration: none;
-    transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.contact-item:hover {
-    border-color: violet;
-    box-shadow: 0 0 12px rgba(238, 130, 238, 0.4);
-}
-
-.contact-label {
-    font-size: 0.75rem;
-    color: rgb(150, 150, 150);
-    text-transform: uppercase;
-}
-
-/* HR */
-
-hr {
-    border-color: white;
-}
-
-/* EXP */
-
-.exp {
-    min-height: 100vh;
-    padding: 1rem;
-    gap: 2rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.expbox {
-    margin-bottom: 50px;
-}
-
-.exptitle {
-    
-}
-
-.expcardlist {
-    
-}
-
-.expcard {
-    margin-top: 50px;
-    width: 50rem;
-    border: 3px solid violet;
-    border-radius: 12px;
-    padding: 1rem 1rem 0.5rem;
-    box-shadow: 0 0 20px violet;
-}
-
-.expcardright {
-    margin-top: 50px;
-    margin-left: 200px;
-    width: 50rem;
-}
-
-.expcardtitle {
-    margin-top: -25px;
-    display: flex;
-}
-
-.expcardtitle span {
-    margin-top: 25px;
-    margin-left: auto;
-}
-
-.expcardplace {
-    margin-top: -15px;
-}
-
-.expcarddesc {
-    display: grid;
-    grid-template-rows: 0fr;            /* collapsed */
-    transition: grid-template-rows 0.3s ease;
-}
-
-.expcard.open .expcarddesc {
-    grid-template-rows: 1fr;            /* expanded */
-}
-
-.expcarddesc > ul {
-    min-height: 0;                      /* required for the 0fr trick */
-    overflow: hidden;
-    margin: 0;
-    padding: 0 0 0 1.5rem;
+    padding: 6px 0;
+    font-size: 1.25rem;
 }
 
 
-/* the arrow button */
-.expArrow {
-    display: block;
-    width: 40px;
-    height: 30px;
-    margin: 0.5rem auto 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-    position: relative;
+/* 8. BIGGER SCREENS (600px and wider)
+   Everything above is for phones. Here we only add extras. */
+@media (min-width: 600px) {
+    body {
+        padding-top: 56px;
+    }
+
+    h2 {
+        font-size: 2.75rem;
+    }
+
+    .skills {
+        gap: 16px 26px;
+        font-size: 1.0625rem;
+    }
+
+    /* Job on the left, dates on the right */
+    summary {
+        display: grid;
+        grid-template-columns: 1fr auto;
+    }
+
+    summary p:last-child {
+        grid-column: 2;
+        grid-row: 1;
+    }
 }
 
-/* the arrow itself: a square with two borders, rotated into a "v" */
-.expArrow::before {
-    content: "";
-    position: absolute;
-    top: 6px;
-    left: 50%;
-    width: 10px;
-    height: 10px;
-    border-right: 3px solid violet;
-    border-bottom: 3px solid violet;
-    transform: translateX(-50%) rotate(45deg);
-    transition: transform 0.3s ease;
-}
 
-/* flips up when open */
-.expcard.open .expArrow::before {
-    top: 11px;
-    transform: translateX(-50%) rotate(225deg);
-}
-
-/* PROJECTS */
-
-.projects {
-    min-height: 100vh;
-    padding: 1rem;
-}
-
-/* WORK IN PROGRESS */
-
-.wip {
-    position: relative;
-    overflow: hidden;
-}
-
-/* blur & block */
-.wip > *:not(.wip-label) {
-    filter: blur(20px);
-    opacity: 0.5;
-    pointer-events: none;
-    user-select: none;
-}
-
-/* text center */
-.wip-label {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-.wip-label h2 {
-    margin: 0;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    text-shadow: 0 0 25px violet, 0 0 10px darkviolet;
-    animation: pulse 2s ease-in-out infinite alternate;
-}
-
-@keyframes pulse {
-    from { text-shadow: 0 0 10px darkviolet; }
-    to   { text-shadow: 0 0 30px violet, 0 0 50px violet; }
-}
-
-.wip-label p {
-    color: rgb(150, 150, 150);
-}
-
-.wip-label a {
-    color: white;
-    text-decoration: underline;
-    text-decoration-color: violet;
-    text-underline-offset: 4px;
-    transition: text-shadow 0.2s, color 0.2s;
-}
-
-.wip-label a:hover {
-    color: violet;
-    text-shadow: 0 0 15px violet;
+/* 9. For people who turn animations off on their device */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    header, .spin { animation: none; }
 }

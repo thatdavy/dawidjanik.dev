@@ -1,330 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>dawidjanik.dev</title>
-        <link rel="stylesheet" href="./style.css">
-        <link rel="icon" href="/abstract-textured-backgound.jpg" type="image/x-icon">
-        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    </head>
-    <body>
-        <!-- NAV -->
-        <nav class="bar">
-            <div class="barlogo">
-                <h1>DJ</h1>
-            </div>
-            <div class="links">
-                <div class="cvicon">
-                    <a href="./CV/CV-A4.html">
-                        <img src="/cv.png" alt="cv"/>
-                    </a>
-                </div>
-                <div class="linkedin">
-                    <a href="https://www.linkedin.com/in/d-janik/">
-                        <img src="/linkedin.png" alt="linkedin"/>
-                    </a>
-                </div>
-                <div class="aboveracing">
-                    <a href="https://aboveracing.bigcartel.com/">
-                        <img src="above.gif" alt="aboveracing"/>
-                    </a>
-                </div>
-            </div>
+<head>
+    <meta charset="UTF-8">
+    <!-- This line makes the page fit phone screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Dawid Janik</title>
+    <meta name="description" content="Dawid Janik from Leeds. Service desk experience, career path, CV and the things I'm building.">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+
+    <!-- Two fonts from Google: Inter (normal text) and Instrument Serif (the slanted words) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;600&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Tip: put <em> around a word to give it the slanted violet font -->
+
+    <!-- INTRO -->
+    <header>
+        <img class="photo" src="images/me.jpg" width="400" height="400" alt="Dawid Janik">
+        <h1>Hey, I’m Dawid.<br>I fix problems and<br>build cool things.</h1>
+
+        <nav class="links">
+            <a href="https://www.linkedin.com/in/d-janik/">LinkedIn</a>
+            <a href="CV/CV-A4.html">View my CV</a>
+            <a href="#contact">Contact</a>
         </nav>
-        <article>
-            <!-- HOME -->
-            <section class="home">
-                <div class="hello">
-                    <h1 id="hi">Hi, it's Dawid here</h1>
-                    <script type="text/javascript">
-                        (function () {
-                            var hi = [
-                                "Hi, it's Dawid here",
-                                "There's something about me..."
-                            ],
-                            i = 0;
-                            setInterval(function (){
-                                $('#hi').fadeOut(function (){
-                                    $(this).html(hi[(i = (i + 1) % hi.length)]).fadeIn();
-                                });
-                            }, 3000)
-                        })();
-                    </script>
-                    <div class="about">
-                        <p>Experienced Service Desk Analyst — 1st/2nd line support, remote troubleshooting, hardware/software diagnostics across multiple departments.</p>
-                        <p>Currently an Automotive Technician looking to get back into an <b>IT role</b>. Outside the work I'm always building or tinkering; currently <b>running ecommerce store</b> with car brand products and run social media account to build the community around the brand, along learning to <b>build websites</b> through coding. Overall I have big passion about <b>IT and computers</b>.</p>
-                        
-                        <div class="shortexp0">
-                            <div class="shortexpblock1">
-                                <div class="shortexp1">
-                                    Experienced in:
-                                </div>
-                                <div class="shortexpicons">
-                                    <div class="shortexpicon">
-                                        <img src="win11.png" alt="win11"/>
-                                        <span class="icontext">Windows 11</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="365.png" alt="365"/>
-                                        <span class="icontext">Microsoft 365</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="ad.png" alt="ad"/>
-                                        <span class="icontext">Active Directory</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="tv.png" alt="tv"/>
-                                        <span class="icontext">TeamViewer</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="service-desk.png" alt="service-desk"/>
-                                        <span class="icontext">ManageEngine ServiceDesk Plus</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="blue-yonder.png" alt="blue-yonder"/>
-                                        <span class="icontext">Warehouse Management System (Blue Yonder)</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="desktop.png" alt="desktop"/>
-                                        <span class="icontext">Desktops/Laptops</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="mobile.png" alt="mobile"/>
-                                        <span class="icontext">Mobile Devices</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="printer.png" alt="printer"/>
-                                        <span class="icontext">Printers/Label Printers (Zebra)</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="rj45.png" alt="rj45"/>
-                                        <span class="icontext">Network Patching</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="rdt.png" alt="rdt"/>
-                                        <span class="icontext">Handheld Mobile Computer (Honeywell MX7T/CK75/CT40)</span>
-                                    </div>
-                                </div>
-                            </div>
 
-                            <div class="shortexpblock2">
-                                <div class="shortexp2">
-                                    Currently getting on:
-                                </div>
-                                <div class="shortexpicons">
-                                    <div class="shortexpicon">
-                                        <img src="html.png" alt="html"/>
-                                        <span class="icontext">HTML</span>
-                                    </div>
-                                    <div class="shortexpicon">
-                                        <img src="css.png" alt="css"/>
-                                        <span class="icontext">CSS</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+        <p class="about">
+            I spent <em>over three years</em> supporting around <em>1,000</em>
+            users on the Torque Logistics service desk. I’m now an automotive
+            technician, still diagnosing faults every day, and looking to get
+            back into <em>IT</em>. Outside work I run
+            <a href="https://aboveracing.bigcartel.com/">Above Racing</a>,
+            a car brand and online store, and I’m learning to
+            <em>build websites</em>.
+        </p>
+    </header>
 
-                        <div class="explore">
-                            <div class="exploreexp">
-                                <a href="#exp">
-                                    <h2>Experience</h2>
-                                </a>
-                            </div>
-                            <div class="exploreprojects">
-                                <a href="#projects">
-                                    <h2>Projects</h2>
-                                </a>
-                            </div>
-                            <div class="explorecontant">
-                                <a href="#" id="contact-open">
-                                    <h2>Contact</h2>
-                                </a>
-                            </div>
-                        </div>
+    <main>
 
-                    </div>
-                </div>   
-            </section>
-            <!-- EXPERIENCE -->
+        <!-- SKILLS -->
+        <section>
+            <h2>Things I <em>know</em></h2>
+            <ul class="skills">
+                <li><img src="images/win11.png" alt="">Windows 11</li>
+                <li><img src="images/365.png" alt="">Microsoft 365</li>
+                <li><img src="images/ad.png" alt="">Active Directory</li>
+                <li><img src="images/tv.png" alt="">TeamViewer</li>
+                <li><img src="images/service-desk.png" alt="">ServiceDesk Plus</li>
+                <li><img src="images/blue-yonder.png" alt="">Blue Yonder WMS</li>
+                <li><img src="images/desktop.png" alt="">Desktops and laptops</li>
+                <li><img src="images/mobile.png" alt="">Mobile devices</li>
+                <li><img src="images/printer.png" alt="">Printers, incl. Zebra</li>
+                <li><img src="images/rj45.png" alt="">Network patching</li>
+                <li><img src="images/rdt.png" alt="">Honeywell handhelds</li>
+            </ul>
+            <p class="learning">
+                Currently learning
+                <img src="images/html.png" alt=""> HTML and
+                <img src="images/css.png" alt=""> CSS.
+                You’re looking at the homework.
+            </p>
+        </section>
 
-            <hr>
-            <section class="exp" id="exp">
-                <div class="expbox">
-                    <div class="exptitle">
-                        <h1>career path</h1>
-                    </div>
-                    <div class="expcardlist">
-                        <div class="expcardleft">
-                            <div class="expcard">
-                                <div class="expcardtitle">
-                                    <h2>Automotive Technician</h2>
-                                    <span>Jul 2025 - Present</span>
-                                </div>
-                                <div class="expcardplace">
-                                    A to Z Motor Spares, Wakefield
-                                </div>
-                                <br>
-                                <div class="expcarddesc">
-                                    <ul>
-                                        <li>Diagnose and resolve complex electrical and mechanical faults using specialist diagnostic equipment (Launch, VCDS), applying structured troubleshooting and root cause analysis</li>
-                                        <li>Communicate technical findings clearly to customers, explaining issues and recommending solutions</li>
-                                        <li>Carry out servicing, maintenance and repairs across a wide range of vehicle makes and models under time pressure</li>
-                                    </ul>
-                                </div>
-                                <button class="expArrow"></button>
-                            </div>
-                        </div>
-                        <div class="expcardright">
-                            <div class="expcard">
-                                <div class="expcardtitle">
-                                    <h2>Service Desk Analyst</h2>
-                                    <span>Mar 2022 - Jul 2025</span>
-                                </div>
-                                <div class="expcardplace">
-                                    Torque Logistics, Leeds
-                                </div>
-                                <br>
-                                <div class="expcarddesc">
-                                    <ul>
-                                        <li>Provided 1st & 2nd line IT support to c.1,000 users across 8 sites and 36 departments, handling 5-15 tickets daily via ManageEngine ServiceDesk Plus, ensuring SLAs were consistently met</li>
-                                        <li>Diagnosed and resolved hardware, software and network issues across Windows 10/11 workstations, laptops, mobile devices and printers, using Active Directory, Microsoft 365 and TeamViewer for remote support</li>
-                                        <li>Escalated incidents and service requests to management and third-party suppliers, maintaining service continuity across all sites</li>
-                                        <li>Researched hardware offers and managed procurement, raising purchase orders and coordinating deployment</li>
-                                        <li>Identified required software updates and coordinated packaging, testing, deployment and patching; wrote and maintained technical documentation</li>
-                                    </ul>
-                                </div>
-                                <button class="expArrow"></button>
-                            </div>
-                        </div>
-                        <div class="expcardleft">
-                            <div class="expcard">
-                                <div class="expcardtitle">
-                                    <h2>Warehouse Administrator</h2>
-                                    <span>Aug 2021 - Mar 2022</span>
-                                </div>
-                                <div class="expcardplace">
-                                    Torque Logistics, Wakefield
-                                </div>
-                                <br>
-                                <div class="expcarddesc">
-                                    <ul>
-                                        <li>Used WMS and MS Office to support management with accurate reporting</li>
-                                        <li>Covered for Operations Supervisor, leading teams up to 10 staff and maintaining hourly KPIs</li>
-                                        <li>Liaised with clients to resolve queries and improve Torque's service delivery</li>
-                                        <li>Troubleshot printer issues to minimise production downtime</li>
-                                    </ul>
-                                </div>
-                                <button class="expArrow"></button>
-                            </div>
-                        </div>
-                        <div class="expcardright">
-                            <div class="expcard">
-                                <div class="expcardtitle">
-                                    <h2>Warehouse Operative</h2>
-                                    <span>Nov 2020 - Aug 2021</span>
-                                </div>
-                                <div class="expcardplace">
-                                    Torque Logistics, Wakefield
-                                </div>
-                                <br>
-                                <div class="expcarddesc">
-                                    <ul>
-                                        <li>Diagnose and resolve complex electrical and mechanical faults using specialist diagnostic equipment (Launch, VCDS), applying structured troubleshooting and root cause analysis</li>
-                                        <li>Communicate technical findings clearly to customers, explaining issues and recommending solutions</li>
-                                        <li>Carry out servicing, maintenance and repairs across a wide range of vehicle makes and models under time pressure</li>
-                                    </ul>
-                                </div>
-                                <button class="expArrow" style="pointer-events: none;"></button>
-                            </div>
-                        </div>
-                        <div class="expcardleft">
-                            <div class="expcard">
-                                <div class="expcardtitle">
-                                    <h2>IT Specialist Internship</h2>
-                                    <span>Jan 2019 - Apr 2019</span>
-                                </div>
-                                <div class="expcardplace">
-                                    General Hospital, Jaworzno in Poland
-                                </div>
-                                <br>
-                                <div class="expcarddesc">
-                                    <ul>
-                                        <li>Support the IT team in maintaining hardware, software and other systems</li>
-                                        <li>Assisting with troubleshooting issues and providing technical support</li>
-                                        <li>Working under pressure when resolving system issues</li>
-                                    </ul>
-                                </div>
-                                <button class="expArrow"></button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <script>
-                    document.querySelectorAll('.expArrow').forEach(function (btn) {
-                        btn.addEventListener('click', function () {
-                            var card = btn.closest('.expcard');
-                            var isOpen = card.classList.toggle('open');
-                            btn.setAttribute('aria-expanded', isOpen);
-                        });
-                    });
-                </script>
-            </section>
+        <!-- CAREER
+             <details> opens and closes by itself, no JavaScript needed -->
+        <section>
+            <h2>Career <em>path</em></h2>
 
-            <!-- PROJECTS -->
+            <details>
+                <summary>
+                    <h3>Automotive Technician</h3>
+                    <p>A to Z Motor Spares, Wakefield</p>
+                    <p>Jul 2025 to present</p>
+                </summary>
+                <ul>
+                    <li>Diagnose and resolve complex electrical and mechanical faults using specialist diagnostic equipment (Launch, VCDS)</li>
+                    <li>Communicate technical findings clearly to customers, explaining issues and recommending solutions</li>
+                    <li>Carry out servicing, maintenance and repairs across a wide range of vehicle makes and models under time pressure</li>
+                </ul>
+            </details>
 
-            <hr>
-            <section class="projects wip" id="projects">
-                <div class="wip-label">
-                    <h2>under construction</h2>
-                    <p>coming soon, meanwhile <a href="https://www.linkedin.com/in/d-janik/" target="_blank" rel="noopener">find me on LinkedIn</a></p>
-                </div>
-                <h1>projects</h1>
-                <div style="text-align: center;">
-                    <p>touge ride game (in progress)</p>
-                    <img src="giphy.gif" alt="game"/>
-                </div>
-            </section>
+            <details>
+                <summary>
+                    <h3>Service Desk Analyst</h3>
+                    <p>Torque Logistics, Leeds</p>
+                    <p>Mar 2022 to Jul 2025</p>
+                </summary>
+                <ul>
+                    <li>1st and 2nd line IT support for around 1,000 users across 8 sites and 36 departments, handling 5-15 tickets daily and consistently meeting SLAs</li>
+                    <li>Diagnosed and resolved hardware, software and network issues across Windows 10/11 workstations, laptops, mobile devices and printers</li>
+                    <li>Escalated incidents and service requests to management and third-party suppliers</li>
+                    <li>Researched hardware offers, raised purchase orders and coordinated deployment</li>
+                    <li>Coordinated software packaging, testing, deployment and patching, and wrote technical documentation</li>
+                </ul>
+            </details>
 
-        </article>
-        <!-- FOOTER -->
-        <footer>
+            <details>
+                <summary>
+                    <h3>Warehouse Administrator</h3>
+                    <p>Torque Logistics, Wakefield</p>
+                    <p>Aug 2021 to Mar 2022</p>
+                </summary>
+                <ul>
+                    <li>Used WMS and MS Office to support management with accurate reporting</li>
+                    <li>Covered for the Operations Supervisor, leading teams of up to 10 staff and maintaining hourly KPIs</li>
+                    <li>Liaised with clients to resolve queries and improve service delivery</li>
+                    <li>Troubleshot printer issues to minimise production downtime</li>
+                </ul>
+            </details>
 
-        </footer>
-        <dialog id="contact-dialog" class="contact-dialog">
-            <button class="contact-close" id="contact-close" aria-label="Close">&times;</button>
-            <h2>Get in touch</h2>
+            <details>
+                <summary>
+                    <h3>Warehouse Operative</h3>
+                    <p>Torque Logistics, Wakefield</p>
+                    <p>Nov 2020 to Aug 2021</p>
+                </summary>
+                <ul>
+                    <li>Picked, packed and dispatched customer orders</li>
+                    <li>Worked to daily deadlines to make sure SLAs were hit</li>
+                </ul>
+            </details>
 
-            <a class="contact-item" href="tel:+447928078207">
-                <span class="contact-label">Phone</span>
-                <span>+44 7928 078207</span>
+            <details>
+                <summary>
+                    <h3>IT Specialist Internship</h3>
+                    <p>General Hospital, Jaworzno, Poland</p>
+                    <p>Jan 2019 to Apr 2019</p>
+                </summary>
+                <ul>
+                    <li>Supported the IT team in maintaining hardware, software and other systems</li>
+                    <li>Assisted with troubleshooting and technical support</li>
+                </ul>
+            </details>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="building">
+            <h2>Things I’m <em>building</em></h2>
+
+            <a href="https://aboveracing.bigcartel.com/">
+                <img class="spin" src="images/above-racing.png" width="400" height="287" alt="Above Racing">
             </a>
+            <p>
+                A car lifestyle brand I co-founded with a friend. We run an
+                online store and build a community around it on social media.
+            </p>
 
-            <a class="contact-item" href="https://www.linkedin.com/in/d-janik/" target="_blank" rel="noopener">
-                <span class="contact-label">LinkedIn</span>
-                <span>Dawid Janik</span>
-            </a>
+            <img class="game" src="images/touge-game.svg" width="320" height="180" alt="Pixel drawing of a car on a mountain road at night">
+            <h3>Touge ride game</h3>
+            <p>In progress. The picture is just the idea for now.</p>
+        </section>
 
-            <a class="contact-item" href="./CV/CV-A4.html" target="_blank">
-                <span class="contact-label">CV</span>
-                <span>View my CV</span>
-            </a>
-        </dialog>
-        <script>
-            const dialog = document.getElementById('contact-dialog');
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Get in <em>touch</em></h2>
+            <p><a href="mailto:dajlo213@gmail.com">dajlo213@gmail.com</a></p>
+            <p><a href="tel:+447928078207">07928 078207</a></p>
+        </section>
 
-            document.getElementById('contact-open').addEventListener('click', (e) => {
-                e.preventDefault();
-                dialog.showModal();
-            });
-
-            document.getElementById('contact-close').addEventListener('click', () => dialog.close());
-
-            // kliknięcie w tło (poza okienkiem) też zamyka
-            dialog.addEventListener('click', (e) => {
-                if (e.target === dialog) dialog.close();
-            });
-        </script>
-    </body>
+    </main>
+</body>
 </html>
