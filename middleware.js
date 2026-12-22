@@ -14,19 +14,29 @@ export default function middleware(request) {
     const isLive = website === "dawidjanik.dev";
     const codeIsRight = code && cookies.split("; ").includes("code=" + code);
 
-    if (isLive || codeIsRight) {
+    // Browsers tell us where a visitor comes from. "same-origin" means they
+    // clicked something on this website. Anything else is a new visit
+    // (typed address, link in a message), so we ask for the code again.
+    const from = request.headers.get("sec-fetch-site");
+    const isNewVisit = from !== null && from !== "same-origin";
+
+    if (isLive || (codeIsRight && !isNewVisit)) {
         // This header tells Vercel: carry on and show the page
         return new Response(null, { headers: { "x-middleware-next": "1" } });
     }
 
-    return new Response(lockPage, {
+    // They typed a code just now, but it was wrong
+    const codeIsWrong = !isNewVisit && cookies.includes("code=");
+    const message = codeIsWrong ? "Wrong code. Please try again." : "";
+
+    return new Response(lockPage.replace("MESSAGE", message), {
         status: 401, // 401 means "not allowed in yet"
         headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" },
     });
 }
 
 // The page with the code box. It saves the typed code in a cookie
-// (a small note in the browser) and loads the page again.
+// (a small note in the browser) and opens the page again.
 const lockPage = `
 <!DOCTYPE html>
 <html lang="en">
@@ -39,20 +49,25 @@ const lockPage = `
         input, button { padding: 12px; border: 0; border-radius: 8px; font: inherit; }
         input { width: 120px; text-align: center; letter-spacing: 6px; }
         button { background: violet; cursor: pointer; }
+        #message { min-height: 28px; color: violet; }
     </style>
 </head>
 <body>
     <form>
         <p><label for="code">Enter the 4-digit code</label></p>
-        <input id="code" inputmode="numeric" maxlength="4" autocomplete="off" required autofocus>
+        <input id="code" inputmode="numeric" pattern="[0-9]{4}" title="4 numbers" maxlength="4" autocomplete="off" required autofocus>
         <button>Open</button>
+        <p id="message" role="alert">MESSAGE</p>
     </form>
     <script>
+        // Delete the old code, so the visitor starts fresh
+        document.cookie = "code=; path=/; max-age=0";
+
         document.querySelector("form").addEventListener("submit", function (event) {
             event.preventDefault();
             const typed = document.getElementById("code").value;
-            document.cookie = "code=" + encodeURIComponent(typed) + "; path=/; max-age=604800; samesite=lax";
-            location.reload();
+            document.cookie = "code=" + encodeURIComponent(typed) + "; path=/; samesite=lax";
+            location.replace(location.pathname);
         });
     </script>
 </body>
