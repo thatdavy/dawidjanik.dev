@@ -4,6 +4,7 @@
 :root {
     --black: black;
     --dark: #1c1c1c;
+    --darker: #0e0e0e;
     --grey: #a8a8a8;
     --white: white;
     --violet: violet;
@@ -140,23 +141,33 @@ header {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 14px 16px; /* up-down, left-right */
+    gap: 8px 6px; /* up-down, left-right */
     margin: 0;
     padding: 0;
     list-style: none;
     color: var(--white);
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
 }
 
 .skills li {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 6px;
+    padding: 8px 10px;
+    border-radius: 99px; /* same shape as the links at the top */
+    background: var(--dark);
+    transition: background 0.4s; /* fades back after a click */
+}
+
+/* :active means "while it is being pressed" */
+.skills li:active {
+    background: var(--darker);
+    transition: none; /* goes dark straight away */
 }
 
 .skills img {
-    width: 24px;
-    height: 24px;
+    width: 20px;
+    height: 20px;
     object-fit: contain; /* fits the icon without stretching it */
 }
 
@@ -264,9 +275,20 @@ details li {
         font-size: 2.75rem;
     }
 
+    /* More room here, so the skills can be bigger */
     .skills {
-        gap: 16px 26px;
-        font-size: 1.0625rem;
+        gap: 8px;
+        font-size: 0.9375rem;
+    }
+
+    .skills li {
+        gap: 8px;
+        padding: 9px 16px;
+    }
+
+    .skills img {
+        width: 24px;
+        height: 24px;
     }
 
     /* Job on the left, dates on the right */
