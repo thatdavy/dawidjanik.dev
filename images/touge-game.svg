@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" shape-rendering="crispEdges">
+  <!-- sky, in flat stripes like an old game -->
+  <path fill="#12061f" d="M0 0h320v30H0z"/><path fill="#1f0a33" d="M0 30h320v22H0z"/><path fill="#35104f" d="M0 52h320v18H0z"/><path fill="#5a1a78" d="M0 70h320v14H0z"/><path fill="#8a2ba0" d="M0 84h320v16H0z"/>
+  <path fill="#fff" d="M30 14h2v2h-2zM74 34h2v2h-2zM112 10h2v2h-2zM150 26h2v2h-2zM268 12h2v2h-2zM298 38h2v2h-2zM196 8h2v2h-2zM14 50h2v2h-2z"/>
+  <!-- moon -->
+  <path fill="#ffd9fb" d="M222 24h20v4h8v6h4v20h-4v6h-8v4h-20v-4h-8v-6h-4V34h4v-6h8z"/>
+  <!-- mountains -->
+  <path fill="#2a0d40" d="M0 100V72h12v-8h12v-8h14v-8h12v8h10v8h14v8h14v8h16v-8h14v-8h14v-8h12v8h14v8h16v8h20v-8h16v-8h18v-8h16v8h14v8h16v-8h18v-8h14v44z"/>
+  <path fill="#1a0829" d="M0 104V86h20v-6h22v6h26v6h30v-6h28v6h40v-6h26v6h34v-8h26v-6h24v6h20v6h24v20z"/>
+  <!-- ground and road -->
+  <path fill="#0f0618" d="M0 100h320v80H0z"/>
+  <path fill="#2b2433" d="M196 100h12l-4 8-14 10-22 14-10 14 100 34H36l52-34 32-16 34-14 30-8z"/>
+  <path fill="#f3dff5" d="M196 104h3l-5 5h-4zM178 114h5l-10 7h-7zM150 126h8l-10 8h-10z"/>
+  <!-- guard rail -->
+  <path fill="#ee82ee" d="M212 100h108v3H212zM222 110h98v4h-98z"/><path fill="#7a2b8f" d="M230 103h3v10h-3zM254 103h3v13h-3zM282 103h3v16h-3zM310 103h3v20h-3z"/>
+  <!-- car, from behind -->
+  <path fill="#05020a" d="M104 164h112v8H104zM108 146h18v24h-18zM194 146h18v24h-18z"/>
+  <path fill="#f4f1f6" d="M128 112h64v4h6v8h6v6h8v28H108v-28h8v-6h6v-8h6z"/>
+  <path fill="#241531" d="M132 116h56v4h4v8h-64v-8h4z"/>
+  <path fill="#5a3b75" d="M136 118h18v4h-6v4h-14v-4h2z"/>
+  <path fill="#15101a" d="M108 140h104v10H108zM108 158h104v4H108z"/>
+  <path fill="#ff2e4d" d="M112 142h24v6h-24zM184 142h24v6h-24z"/><path fill="#ffb3c0" d="M116 143h6v3h-6zM198 143h6v3h-6z"/>
+  <path fill="#ffe14d" d="M146 151h28v7h-28z"/><path fill="#15101a" d="M150 153h4v3h-4zM156 153h4v3h-4zM162 153h8v3h-8z"/>
+  <path fill="#15101a" d="M112 106h96v4h-96zM120 110h4v14h-4zM196 110h4v14h-4z"/>
+  <!-- speed bar -->
+  <path fill="#05020a" d="M12 156h64v14H12z"/><path fill="#ee82ee" d="M15 159h6v8h-6zM23 159h6v8h-6zM31 159h6v8h-6zM39 159h6v8h-6zM47 159h6v8h-6z"/><path fill="#ff2e4d" d="M55 159h6v8h-6z"/><path fill="#35104f" d="M63 159h6v8h-6z"/>
+</svg>
