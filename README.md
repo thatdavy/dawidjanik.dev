@@ -31,4 +31,4 @@ No frameworks. I wanted to keep it simple, fast and easy to use on a phone.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/d-janik/)
+[dajlo213@gmail.com](mailto:dajlo213@gmail.com)
