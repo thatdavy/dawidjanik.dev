@@ -25,7 +25,7 @@ No frameworks. I wanted to keep it simple, fast and easy to use on a phone.
 
 ## How I update it
 
-1. I make changes on the `pre-launch` branch and check them on a private preview.
+1. I make changes on the `pre-prod` branch and check them on a private preview.
 2. When I'm happy, I merge into `main` and Vercel puts it live.
 
 ## Contact
