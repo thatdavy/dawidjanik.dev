@@ -135,6 +135,14 @@ header {
     text-decoration: none;
 }
 
+/* On phones the four buttons at the top sit two by two */
+@media (max-width: 599px) {
+    header .links {
+        max-width: 240px; /* only two buttons fit in one row */
+        margin: 32px auto; /* auto keeps them in the middle */
+    }
+}
+
 .about {
     font-size: 1.1875rem;
     text-wrap: pretty; /* avoids one lonely word on the last line */
